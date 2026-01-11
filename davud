@@ -1,0 +1,102 @@
+#9
+
+  points = [(1, 2), (3, 4), (-1, 0), (0, 0)]
+
+distances = []
+
+for x, y in points:
+    d = x*x + y*y
+    distances.append((d, (x, y)))
+
+distances.sort()
+
+result = []
+result.append(distances[0][1])
+result.append(distances[1][1])
+
+print(result)
+
+
+
+  #10
+
+
+
+  matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+n = len(matrix)
+
+main_sum = 0
+second_sum = 0
+
+for i in range(n):
+    main_sum += matrix[i][i]
+    second_sum += matrix[i][n - 1 - i]
+
+if n % 2 == 1:
+    middle = matrix[n//2][n//2]
+    second_sum -= middle
+
+print("Основная диагональ:", main_sum)
+print("Обратная диагональ:", second_sum)
+
+
+
+  #11
+
+
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+n = len(matrix)
+
+main_sum = 0
+second_sum = 0
+
+for i in range(n):
+    main_sum += matrix[i][i]
+    second_sum += matrix[i][n - 1 - i]
+
+if n % 2 == 1:
+    middle = matrix[n//2][n//2]
+    second_sum -= middle
+
+print("Основная диагональ:", main_sum)
+print("Обратная диагональ:", second_sum)
+
+
+
+
+
+
+#12
+
+commands = "UURDDL"
+
+x = 0
+y = 0
+
+for c in commands:
+    if c == "U":
+        y += 1
+    elif c == "D":
+        y -= 1
+    elif c == "R":
+        x += 1
+    elif c == "L":
+        x -= 1
+
+if x == 0 and y == 0:
+    print("başlanğıc nöqtəyə qayıtdı")
+else:
+    print(x, y)
+
+
+                    
